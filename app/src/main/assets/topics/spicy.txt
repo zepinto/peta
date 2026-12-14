@@ -1,0 +1,199 @@
+en: My most embarrassing moment at school
+pt: O momento mais embaraçoso que vivi na escola
+es: El momento más vergonzoso que viví en el colegio
+
+en: A white lie I told recently
+pt: Uma mentira inocente que disse há pouco tempo
+es: Una mentirijilla que dije hace poco
+
+en: My worst date
+pt: O meu pior encontro
+es: Mi peor cita
+
+en: Something silly I did at a party
+pt: Uma parvoíce que fiz numa festa
+es: Una tontería que hice en una fiesta
+
+en: My biggest guilty pleasure
+pt: O meu maior prazer culpado
+es: Mi mayor placer culpable
+
+en: A song I secretly love
+pt: Uma música de que gosto às escondidas
+es: Una canción que me encanta en secreto
+
+en: My first celebrity crush
+pt: A minha primeira paixoneta por uma pessoa famosa
+es: Mi primer amor platónico famoso
+
+en: A message I sent to the wrong person
+pt: Uma mensagem que mandei à pessoa errada
+es: Un mensaje que envié a la persona equivocada
+
+en: The most childish thing I still do
+pt: A coisa mais infantil que ainda faço
+es: Lo más infantil que sigo haciendo
+
+en: An excuse I used to get out of plans
+pt: Uma desculpa que usei para fugir a um plano
+es: Una excusa que puse para librarme de un plan
+
+en: Something I pretended to like
+pt: Uma coisa de que fingi gostar
+es: Algo que fingí que me gustaba
+
+en: A time I got caught red-handed
+pt: Uma vez em que me apanharam em flagrante
+es: Una vez que me pillaron con las manos en la masa
+
+en: Something embarrassing I looked up online
+pt: Uma coisa embaraçosa que pesquisei na internet
+es: Algo vergonzoso que busqué en internet
+
+en: A time I fell asleep where I should not have
+pt: Uma vez em que adormeci onde não devia
+es: Una vez que me dormí donde no debía
+
+en: A lie I told my parents as a teenager
+pt: Uma mentira que contei aos meus pais na adolescência
+es: Una mentira que les conté a mis padres de adolescente
+
+en: My worst cooking disaster
+pt: O meu pior desastre na cozinha
+es: Mi peor desastre en la cocina
+
+en: A time someone caught me singing to myself
+pt: Uma vez em que me ouviram cantar às escondidas
+es: Una vez que me pillaron cantando a solas
+
+en: The weirdest thing I have done out of boredom
+pt: A coisa mais estranha que fiz por tédio
+es: Lo más raro que he hecho por aburrimiento
+
+en: A weird habit I have at home
+pt: Um hábito estranho que tenho em casa
+es: Una costumbre rara que tengo en casa
+
+en: The worst thing I have said in a job interview
+pt: A pior coisa que disse numa entrevista de emprego
+es: Lo peor que he dicho en una entrevista de trabajo
+
+en: A time I laughed at completely the wrong moment
+pt: Uma vez em que me ri na pior altura
+es: Una vez que me reí en el peor momento
+
+en: The cheesiest chat-up line I have used or heard
+pt: A pior frase de engate que já usei ou ouvi
+es: La peor frase para ligar que he usado u oído
+
+en: A rule I still break when nobody is looking
+pt: Uma regra que ainda quebro quando ninguém vê
+es: Una norma que me salto cuando nadie mira
+
+en: A TV programme I am embarrassed to watch
+pt: Um programa de TV que tenho vergonha de ver
+es: Un programa de tele que me da vergüenza ver
+
+en: The silliest thing that has made me cry
+pt: A coisa mais parva que já me fez chorar
+es: La mayor tontería por la que he llorado
+
+en: The most embarrassing thing I said to a teacher or boss
+pt: A coisa mais embaraçosa que disse a um professor ou chefe
+es: Lo más vergonzoso que le he dicho a un profe o jefe
+
+en: A party I sneaked out of
+pt: Uma festa de onde saí à francesa
+es: Una fiesta de la que me fui a la francesa
+
+en: A time I tripped or fell over in public
+pt: Uma vez em que tropecei ou caí em público
+es: Una vez que tropecé o me caí en público
+
+en: A time I faked being ill to skip school or work
+pt: Uma vez em que fingi estar doente para faltar
+es: Una vez que fingí encontrarme mal para faltar
+
+en: My most cringeworthy social media post
+pt: A publicação mais embaraçosa que fiz nas redes sociais
+es: La publicación más vergonzosa que he hecho en redes
+
+en: The worst prank I played on a sibling or cousin
+pt: A pior partida que fiz a um irmão ou primo
+es: La peor broma que le gasté a un hermano o primo
+
+en: A time I called someone by the wrong name
+pt: Uma vez em que chamei alguém pelo nome errado
+es: Una vez que llamé a alguien por el nombre equivocado
+
+en: My most awkward moment with a neighbour
+pt: O momento mais constrangedor com um vizinho
+es: Mi momento más incómodo con un vecino
+
+en: Something I did that my parents still do not know
+pt: Uma coisa que fiz e que os meus pais ainda não sabem
+es: Algo que hice y que mis padres aún no saben
+
+en: The strangest food combination I secretly enjoy
+pt: A mistura de comida mais estranha de que gosto
+es: La mezcla de comida más rara que me gusta
+
+en: A time I talked my way out of trouble
+pt: Uma vez em que me safei de um sarilho com conversa
+es: Una vez que me libré de un lío a base de labia
+
+en: A silly fear I still have
+pt: Um medo parvo que ainda tenho
+es: Un miedo absurdo que todavía tengo
+
+en: The pettiest thing I have ever done
+pt: A coisa mais mesquinha que já fiz
+es: Lo más mezquino que he hecho
+
+en: A time I pretended to know someone
+pt: Uma vez em que fingi conhecer alguém
+es: Una vez que fingí conocer a alguien
+
+en: My worst karaoke performance
+pt: A minha pior atuação no karaoke
+es: Mi peor actuación en un karaoke
+
+en: A time I nodded along without understanding a word
+pt: Uma vez em que concordei sem perceber nada
+es: Una vez que asentí sin entender ni una palabra
+
+en: Where my first kiss happened
+pt: Onde foi o meu primeiro beijo
+es: Dónde fue mi primer beso
+
+en: The most embarrassing thing I own
+pt: A coisa mais embaraçosa que tenho em casa
+es: Lo más vergonzoso que tengo en casa
+
+en: A time I blamed someone else for something I did
+pt: Uma vez em que culpei outra pessoa por algo que fiz
+es: Una vez que culpé a otro de algo que hice yo
+
+en: The worst thing I have done to something I borrowed
+pt: O pior que já fiz a uma coisa emprestada
+es: Lo peor que le he hecho a algo prestado
+
+en: A spoiler I gave away on purpose
+pt: Um spoiler que contei de propósito
+es: Un spoiler que solté adrede
+
+en: The silliest thing I have spent money on
+pt: A maior tolice em que gastei dinheiro
+es: La mayor tontería en la que he gastado dinero
+
+en: A time I walked into the wrong toilet
+pt: Uma vez em que entrei na casa de banho errada
+es: Una vez que entré en el baño equivocado
+
+en: A time I waved back at someone who was not waving at me
+pt: Uma vez em que acenei a quem não me estava a acenar
+es: Una vez que devolví un saludo que no era para mí
+
+en: The worst thing I said when meeting the in-laws
+pt: A pior coisa que disse ao conhecer os sogros
+es: Lo peor que dije al conocer a mis suegros

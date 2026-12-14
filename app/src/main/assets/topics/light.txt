@@ -1,0 +1,279 @@
+en: My first job
+pt: O meu primeiro emprego
+es: Mi primer trabajo
+
+en: What I usually have for breakfast
+pt: O que costumo comer ao pequeno-almoço
+es: Lo que suelo desayunar
+
+en: The time I normally go to bed
+pt: A hora a que normalmente me deito
+es: La hora a la que suelo acostarme
+
+en: My favourite hobby
+pt: O meu passatempo preferido
+es: Mi afición favorita
+
+en: A food I cannot stand
+pt: Uma comida que não suporto
+es: Una comida que no soporto
+
+en: A hidden talent of mine
+pt: Um talento escondido que tenho
+es: Un talento oculto que tengo
+
+en: The furthest I have been from home
+pt: O sítio mais longe de casa onde já estive
+es: El sitio más lejos de casa en el que he estado
+
+en: My usual order at a café
+pt: O que costumo pedir num café
+es: Lo que suelo pedir en una cafetería
+
+en: The last film I saw at the cinema
+pt: O último filme que vi no cinema
+es: La última película que vi en el cine
+
+en: The app I use most on my phone
+pt: A aplicação que mais uso no telemóvel
+es: La aplicación que más uso en el móvil
+
+en: My favourite way to spend a Sunday
+pt: A minha forma preferida de passar um domingo
+es: Mi forma favorita de pasar un domingo
+
+en: A song I know all the words to
+pt: Uma música que sei de cor
+es: Una canción que me sé de memoria
+
+en: The sport I played most at school
+pt: O desporto que mais pratiquei na escola
+es: El deporte que más practiqué en el colegio
+
+en: How I get to work or school
+pt: Como vou para o trabalho ou para a escola
+es: Cómo voy al trabajo o a clase
+
+en: My favourite dish to cook
+pt: O meu prato preferido para cozinhar
+es: Mi plato favorito para cocinar
+
+en: A country I would love to visit
+pt: Um país que adorava visitar
+es: Un país que me encantaría visitar
+
+en: The last book I read
+pt: O último livro que li
+es: El último libro que leí
+
+en: Something I always carry with me
+pt: Uma coisa que trago sempre comigo
+es: Algo que siempre llevo encima
+
+en: My favourite ice cream flavour
+pt: O meu sabor de gelado preferido
+es: Mi sabor de helado favorito
+
+en: The first concert I went to
+pt: O primeiro concerto a que fui
+es: El primer concierto al que fui
+
+en: A TV series I have watched more than once
+pt: Uma série que já vi mais de uma vez
+es: Una serie que he visto más de una vez
+
+en: How I take my coffee or tea
+pt: Como bebo o café ou o chá
+es: Cómo tomo el café o el té
+
+en: How many alarms I set in the morning
+pt: Quantos despertadores ponho de manhã
+es: Cuántas alarmas pongo por la mañana
+
+en: My favourite board or card game
+pt: O meu jogo de tabuleiro ou de cartas preferido
+es: Mi juego de mesa o de cartas favorito
+
+en: A word I say far too often
+pt: Uma palavra que digo vezes demais
+es: Una palabra que digo demasiado
+
+en: The first thing I do when I wake up
+pt: A primeira coisa que faço quando acordo
+es: Lo primero que hago al despertarme
+
+en: A language I can say a few words in
+pt: Uma língua em que sei dizer umas palavras
+es: Un idioma en el que sé decir unas palabras
+
+en: My favourite snack
+pt: O meu lanche preferido
+es: Mi tentempié favorito
+
+en: Where I usually go on holiday
+pt: Para onde costumo ir de férias
+es: Adónde suelo ir de vacaciones
+
+en: The music I listen to while I work
+pt: A música que ouço enquanto trabalho
+es: La música que escucho mientras trabajo
+
+en: A shop I could spend hours in
+pt: Uma loja onde podia passar horas
+es: Una tienda en la que podría pasar horas
+
+en: My favourite pizza topping
+pt: O meu ingrediente preferido na pizza
+es: Mi ingrediente favorito en la pizza
+
+en: The last thing I bought online
+pt: A última coisa que comprei pela internet
+es: Lo último que compré por internet
+
+en: A household chore I actually enjoy
+pt: Uma tarefa de casa de que até gosto
+es: Una tarea de casa que hasta me gusta
+
+en: Something I always forget
+pt: Uma coisa de que me esqueço sempre
+es: Algo que siempre se me olvida
+
+en: My favourite fruit
+pt: A minha fruta preferida
+es: Mi fruta favorita
+
+en: The sport I most enjoy watching
+pt: O desporto que mais gosto de ver
+es: El deporte que más me gusta ver
+
+en: An animal I would love to have as a pet
+pt: Um animal que adorava ter em casa
+es: Un animal que me encantaría tener de mascota
+
+en: A typical dish from my home town
+pt: Um prato típico da minha terra
+es: Un plato típico de mi tierra
+
+en: My favourite spot at home
+pt: O meu canto preferido da casa
+es: Mi rincón favorito de casa
+
+en: A podcast or channel I follow
+pt: Um podcast ou canal que sigo
+es: Un pódcast o canal que sigo
+
+en: The longest queue I have stood in, and why
+pt: A fila mais longa em que já estive, e porquê
+es: La cola más larga que he hecho, y por qué
+
+en: My favourite place in my town or city
+pt: O meu sítio preferido na minha cidade
+es: Mi sitio favorito de mi ciudad
+
+en: A film I could watch again and again
+pt: Um filme que podia ver vezes sem conta
+es: Una película que podría ver una y otra vez
+
+en: The video game I have played most
+pt: O videojogo que mais joguei
+es: El videojuego al que más he jugado
+
+en: My favourite subject at school
+pt: A disciplina de que mais gostava na escola
+es: La asignatura que más me gustaba en el colegio
+
+en: My favourite dessert
+pt: A minha sobremesa preferida
+es: Mi postre favorito
+
+en: What I like doing on a rainy day
+pt: O que gosto de fazer num dia de chuva
+es: Lo que me gusta hacer un día de lluvia
+
+en: My favourite street food
+pt: A minha comida de rua preferida
+es: Mi comida callejera favorita
+
+en: A famous person I would like to have dinner with
+pt: Uma pessoa famosa com quem gostava de jantar
+es: Un famoso con el que me gustaría cenar
+
+en: My favourite word in another language
+pt: A minha palavra preferida noutra língua
+es: Mi palabra favorita en otro idioma
+
+en: The superpower I would choose
+pt: O superpoder que escolheria
+es: El superpoder que elegiría
+
+en: A job I would do if I could start again
+pt: Uma profissão que teria se começasse de novo
+es: Una profesión que tendría si empezara de nuevo
+
+en: My favourite emoji
+pt: O meu emoji preferido
+es: Mi emoji favorito
+
+en: The last photo I took on my phone
+pt: A última fotografia que tirei com o telemóvel
+es: La última foto que hice con el móvil
+
+en: A gadget I could not live without
+pt: Um aparelho sem o qual não vivia
+es: Un aparato sin el que no podría vivir
+
+en: My favourite sandwich
+pt: A minha sandes preferida
+es: Mi bocadillo favorito
+
+en: How I unwind after a long day
+pt: Como descontraio depois de um dia longo
+es: Cómo desconecto tras un día largo
+
+en: A sport I have tried only once
+pt: Um desporto que só experimentei uma vez
+es: Un deporte que solo he probado una vez
+
+en: My favourite cartoon when I was little
+pt: Os desenhos animados de que mais gostava em criança
+es: Los dibujos animados que más me gustaban en mi infancia
+
+en: The city I would choose to live in
+pt: A cidade onde escolheria viver
+es: La ciudad en la que elegiría vivir
+
+en: What I like most about my job or studies
+pt: O que mais gosto no meu trabalho ou curso
+es: Lo que más me gusta de mi trabajo o estudios
+
+en: How many tabs I have open right now
+pt: Quantos separadores tenho abertos neste momento
+es: Cuántas pestañas tengo abiertas ahora mismo
+
+en: A sauce I put on everything
+pt: Um molho que ponho em tudo
+es: Una salsa que le echo a todo
+
+en: What I do on my lunch break
+pt: O que faço na hora de almoço
+es: Lo que hago en la pausa de la comida
+
+en: Something I would like to learn to do
+pt: Uma coisa que gostava de aprender a fazer
+es: Algo que me gustaría aprender a hacer
+
+en: The thing I use most in my kitchen
+pt: O objeto que mais uso na cozinha
+es: El utensilio que más uso en la cocina
+
+en: A museum or monument I have visited
+pt: Um museu ou monumento que já visitei
+es: Un museo o monumento que he visitado
+
+en: A comic or cartoon character I like
+pt: Uma personagem de banda desenhada de que gosto
+es: Un personaje de cómic que me gusta
+
+en: The wallpaper on my phone
+pt: A imagem de fundo do meu telemóvel
+es: El fondo de pantalla de mi móvil

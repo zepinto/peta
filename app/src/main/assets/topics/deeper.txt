@@ -1,0 +1,279 @@
+en: Something I collected as a child
+pt: Uma coisa que colecionava em criança
+es: Algo que coleccionaba en mi infancia
+
+en: An unusual place where I have slept
+pt: Um sítio invulgar onde já dormi
+es: Un sitio poco habitual en el que he dormido
+
+en: What I wanted to be when I grew up
+pt: O que queria ser quando fosse grande
+es: Lo que quería ser de mayor
+
+en: My earliest memory
+pt: A minha memória mais antiga
+es: Mi recuerdo más antiguo
+
+en: A moment I am really proud of
+pt: Um momento de que me orgulho muito
+es: Un momento que me llena de orgullo
+
+en: A fear I had as a child
+pt: Um medo que tinha em criança
+es: Un miedo que tenía en mi infancia
+
+en: A family tradition we still keep
+pt: Uma tradição de família que ainda mantemos
+es: Una tradición familiar que seguimos manteniendo
+
+en: The first thing I bought with my own money
+pt: A primeira coisa que comprei com o meu dinheiro
+es: Lo primero que compré con mi propio dinero
+
+en: A dream I still want to come true
+pt: Um sonho que ainda quero realizar
+es: Un sueño que aún quiero cumplir
+
+en: The strangest job I have done
+pt: O trabalho mais estranho que já fiz
+es: El trabajo más raro que he hecho
+
+en: A teacher I still remember, and why
+pt: Um professor de quem ainda me lembro, e porquê
+es: Un profesor al que todavía recuerdo, y por qué
+
+en: My first holiday without my parents
+pt: As minhas primeiras férias sem os meus pais
+es: Mis primeras vacaciones sin mis padres
+
+en: A book or film that changed how I think
+pt: Um livro ou filme que mudou a minha forma de pensar
+es: Un libro o película que cambió mi forma de pensar
+
+en: The best advice I have ever been given
+pt: O melhor conselho que já me deram
+es: El mejor consejo que me han dado
+
+en: A risk I took that paid off
+pt: Um risco que corri e que valeu a pena
+es: Un riesgo que corrí y que mereció la pena
+
+en: The bravest thing I have done
+pt: A coisa mais corajosa que já fiz
+es: Lo más valiente que he hecho
+
+en: A place from my childhood I would love to revisit
+pt: Um sítio da minha infância onde adorava voltar
+es: Un lugar de mi infancia al que me encantaría volver
+
+en: My nickname as a child
+pt: A minha alcunha em criança
+es: Mi apodo en la infancia
+
+en: The game I played most in the playground
+pt: A brincadeira que mais fazia no recreio
+es: El juego al que más jugaba en el recreo
+
+en: My first pet and its name
+pt: O meu primeiro animal de estimação e o nome dele
+es: Mi primera mascota y cómo se llamaba
+
+en: A prize I have won
+pt: Um prémio que já ganhei
+es: Un premio que he ganado
+
+en: Something I learnt from my grandparents
+pt: Uma coisa que aprendi com os meus avós
+es: Algo que aprendí de mis abuelos
+
+en: A smell that takes me back to childhood
+pt: Um cheiro que me leva de volta à infância
+es: Un olor que me devuelve a la infancia
+
+en: The most memorable trip I have taken
+pt: A viagem mais memorável que já fiz
+es: El viaje más memorable que he hecho
+
+en: A time I got completely lost
+pt: Uma vez em que me perdi completamente
+es: Una vez que me perdí por completo
+
+en: A famous person I have met or seen in person
+pt: Uma pessoa famosa que conheci ou vi ao vivo
+es: Un famoso al que he conocido o visto en persona
+
+en: Where I went on my first flight
+pt: Para onde fui no meu primeiro voo
+es: Adónde fui en mi primer vuelo
+
+en: Something I built or made with my own hands
+pt: Uma coisa que construí ou fiz com as minhas mãos
+es: Algo que construí o hice con mis propias manos
+
+en: A rule I used to break as a child
+pt: Uma regra que eu quebrava em criança
+es: Una norma que me saltaba en mi infancia
+
+en: The strangest dream I remember
+pt: O sonho mais estranho de que me lembro
+es: El sueño más raro que recuerdo
+
+en: An odd coincidence that happened to me
+pt: Uma coincidência estranha que me aconteceu
+es: Una coincidencia extraña que me pasó
+
+en: A habit I picked up from my parents
+pt: Um hábito que herdei dos meus pais
+es: Una costumbre que heredé de mis padres
+
+en: The hardest thing I have learnt to do
+pt: A coisa mais difícil que já aprendi a fazer
+es: Lo más difícil que he aprendido a hacer
+
+en: A goal I have for the next five years
+pt: Um objetivo que tenho para os próximos cinco anos
+es: Una meta que tengo para los próximos cinco años
+
+en: A decision that changed my life
+pt: Uma decisão que mudou a minha vida
+es: Una decisión que cambió mi vida
+
+en: Someone who inspires me
+pt: Uma pessoa que me inspira
+es: Alguien que me inspira
+
+en: The best birthday I have had
+pt: O melhor aniversário que já tive
+es: El mejor cumpleaños que he tenido
+
+en: A meal I will never forget
+pt: Uma refeição que nunca vou esquecer
+es: Una comida que nunca olvidaré
+
+en: The first album I owned
+pt: O primeiro disco que tive
+es: El primer disco que tuve
+
+en: An instrument I learnt or tried to learn
+pt: Um instrumento que aprendi ou tentei aprender
+es: Un instrumento que aprendí o intenté aprender
+
+en: The most beautiful place I have seen
+pt: O sítio mais bonito que já vi
+es: El lugar más bonito que he visto
+
+en: A family recipe I love
+pt: Uma receita de família de que gosto muito
+es: Una receta familiar que me encanta
+
+en: Something unusual about my family
+pt: Uma coisa invulgar sobre a minha família
+es: Algo poco común de mi familia
+
+en: A story my family always tells about me
+pt: Uma história que a minha família conta sempre sobre mim
+es: Una historia que mi familia siempre cuenta de mí
+
+en: The first friend I can remember
+pt: A primeira amizade de que me lembro
+es: La primera amistad que recuerdo
+
+en: A time I helped a stranger
+pt: Uma vez em que ajudei um desconhecido
+es: Una vez que ayudé a un desconocido
+
+en: Something I believed as a child that was not true
+pt: Uma coisa em que acreditava em criança e era mentira
+es: Algo que creía en mi infancia y no era verdad
+
+en: A competition I took part in
+pt: Uma competição em que participei
+es: Una competición en la que participé
+
+en: A place I have lived
+pt: Um sítio onde já vivi
+es: Un lugar en el que he vivido
+
+en: Where my dream house would be
+pt: Onde ficaria a casa dos meus sonhos
+es: Dónde estaría la casa de mis sueños
+
+en: A period of history I would like to visit
+pt: Uma época da história que gostava de visitar
+es: Una época de la historia que me gustaría visitar
+
+en: Something I taught myself
+pt: Uma coisa que aprendi por conta própria
+es: Algo que aprendí por mi cuenta
+
+en: The most unusual food I have tried
+pt: A comida mais exótica que já provei
+es: La comida más exótica que he probado
+
+en: A wild animal I have seen up close
+pt: Um animal selvagem que vi de perto
+es: Un animal salvaje que he visto de cerca
+
+en: A time I appeared on TV, radio or in the paper
+pt: Uma vez em que apareci na TV, na rádio ou no jornal
+es: Una vez que salí en la tele, la radio o el periódico
+
+en: A tradition from my home town
+pt: Uma tradição da minha terra
+es: Una tradición de mi pueblo o ciudad
+
+en: The best present I have ever received
+pt: A melhor prenda que já recebi
+es: El mejor regalo que me han hecho
+
+en: Something I would tell my younger self
+pt: Uma coisa que diria ao meu eu mais novo
+es: Algo que le diría a mi yo más joven
+
+en: A natural phenomenon I have witnessed
+pt: Um fenómeno natural que já presenciei
+es: Un fenómeno natural que he presenciado
+
+en: A time I laughed until I cried
+pt: Uma vez em que me ri até chorar
+es: Una vez que me reí hasta llorar
+
+en: Something that happened on my first day at work
+pt: Uma coisa que aconteceu no meu primeiro dia de trabalho
+es: Algo que pasó en mi primer día de trabajo
+
+en: The most unusual thing I have done on holiday
+pt: A coisa mais invulgar que fiz nas férias
+es: Lo más raro que he hecho en vacaciones
+
+en: A journey that went wrong
+pt: Uma viagem que correu mal
+es: Un viaje que salió mal
+
+en: A personal challenge I have overcome
+pt: Um desafio pessoal que superei
+es: Un reto personal que he superado
+
+en: The object I treasure most
+pt: O objeto que mais estimo
+es: El objeto que más aprecio
+
+en: A song that reminds me of a special moment
+pt: Uma música que me lembra um momento especial
+es: Una canción que me recuerda un momento especial
+
+en: Something I did for the first time this year
+pt: Uma coisa que fiz pela primeira vez este ano
+es: Algo que hice por primera vez este año
+
+en: Something I was very good at as a child
+pt: Uma coisa que fazia muito bem em criança
+es: Algo que se me daba muy bien en mi infancia
+
+en: A tradition I would like to start
+pt: Uma tradição que gostava de criar
+es: Una tradición que me gustaría empezar
+
+en: Something that always makes me feel at home
+pt: Uma coisa que me faz sempre sentir em casa
+es: Algo que siempre me hace sentir en casa
